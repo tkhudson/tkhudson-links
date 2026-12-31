@@ -1,0 +1,35 @@
+/*
+* Page-specific styles for Ty Hudson's LittleLink page.
+* LittleLink core styles stay in reset.css, style.css, and brands.css.
+*/
+
+.button {
+	width: min(22rem, 100%);
+}
+
+.bio {
+	margin-bottom: var(--spacing-s);
+}
+
+.verse {
+	margin: 0 0 var(--spacing-l) 0;
+	font-size: var(--scale-0);
+	font-weight: 600;
+	letter-spacing: 0.04em;
+	opacity: 0.72;
+}
+
+.link-group {
+	margin: var(--spacing-s) 0 var(--spacing-m) 0;
+	font-size: 0.8125rem;
+	font-weight: 700;
+	letter-spacing: 0.12em;
+	text-transform: uppercase;
+	opacity: 0.62;
+}
+
+@media (max-width: 34.375rem) {
+	.verse {
+		margin-bottom: var(--spacing-m);
+	}
+}
